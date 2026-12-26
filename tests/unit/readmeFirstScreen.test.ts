@@ -50,7 +50,7 @@ describe("the README first screen (H13)", () => {
     const jobs = readme.indexOf("## The five jobs");
     expect(jobs).toBeGreaterThan(judge);
     expect(jobs).toBeLessThan(table);
-    const path = readme.slice(judge, jobs).split("\n").filter((l) => l.trim() && !l.startsWith("#") && l !== "Film:");
+    const path = readme.slice(judge, jobs).split("\n").filter((l) => l.trim() && !l.startsWith("#") && !l.startsWith("Film:"));
     expect(path).toHaveLength(5);
     expect(readme.slice(judge, jobs)).toContain("Film:");
   });
