@@ -14,7 +14,7 @@ Press "Mask". Press each button whose label starts with "Keep", for a word that 
 Press "Ask a second reader", then "Send".
 Press "Draft", then "Send". Stop when the finished note is labelled "in the cloud".
 
-Film:
+Film: https://www.youtube.com/watch?v=NdAlxkeW6jo
 
 ## The five jobs
 
