@@ -136,7 +136,7 @@ describe("H27 text order", () => {
     const readme = read("README.md").split("\n");
     const top = readme.slice(readme.indexOf("# Doorstep Notes") + 1, readme.indexOf("## Judge path")).filter((l) => l.trim());
     expect(top).toHaveLength(5);
-    const path = readme.slice(readme.indexOf("## Judge path") + 1, readme.indexOf("## The five jobs")).filter((l) => l.trim() && l !== "Film:");
+    const path = readme.slice(readme.indexOf("## Judge path") + 1, readme.indexOf("## The five jobs")).filter((l) => l.trim() && !l.startsWith("Film:"));
     expect(path).toHaveLength(5);
     const story = read("docs/submission/STORY.md").split("\n");
     const open = story.slice(story.indexOf("# Doorstep Notes") + 1, story.indexOf("## Dana's evening")).filter((l) => l.trim());
